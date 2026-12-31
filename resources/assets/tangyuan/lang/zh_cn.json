@@ -1,0 +1,71 @@
+{
+  "tangyuan.options.page.pipeline": "管线设置",
+  "tangyuan.options.page.shaders": "光影兼容",
+  "tangyuan.options.unit.blocks": "%s 格",
+
+  "tangyuan.options.backend.auto": "自动",
+  "tangyuan.options.backend.cpu_batch": "CPU 批处理",
+  "tangyuan.options.backend.gpu_resident": "GPU 常驻",
+
+  "tangyuan.options.vanilla_mode.off": "关闭",
+  "tangyuan.options.vanilla_mode.pilot": "试点",
+  "tangyuan.options.vanilla_mode.vanilla": "仅原版",
+  "tangyuan.options.vanilla_mode.all": "全部",
+
+  "tangyuan.options.enabled.name": "汤圆总开关",
+  "tangyuan.options.enabled.tooltip": "启用汤圆 GPU 渲染管线总控。关闭后所有加速子模块将停用并回退至原版渲染，可用于快速排查渲染或模组兼容问题。",
+  "tangyuan.options.enabled.unsupported_tooltip": "当前显卡驱动仅支持 OpenGL %s（汤圆需要 OpenGL 4.3+）。所有 GPU 渲染管线已自动进入原版安全回退模式，请更新显卡驱动或在支持 OpenGL 4.3+ 的设备上启用。",
+  "tangyuan.fallback.chat_notice": "§e[汤圆] 检测到当前显卡驱动仅支持 OpenGL %s（需要 OpenGL 4.3+），已自动切换至原版安全回退模式，不影响正常游玩。",
+
+  "tangyuan.options.backend.name": "渲染后端",
+  "tangyuan.options.backend.tooltip": "选择几何提交后端。“自动”在显卡支持时优先使用 GPU 常驻显存绘制；“CPU 批处理”保留旧版兼容路径。遇到显存异常或画面错误时可切回 CPU 批处理。",
+
+  "tangyuan.options.vanilla_mode.name": "实体模型管线",
+  "tangyuan.options.vanilla_mode.tooltip": "控制原版 ModelPart 实体与方块实体的 GPU 实例化范围。“试点”仅加速盔甲架与旗帜；“仅原版”涵盖原版实体；“全部”同时包含兼容的模组实体。若个别模组实体显示异常，可降级为“仅原版”或“关闭”。",
+
+  "tangyuan.options.baked_model.name": "静态模型批处理",
+  "tangyuan.options.baked_model.tooltip": "对掉落物、展示框、手持物品及静态方块模型启用 GPU 实例化渲染，显著降低密集仓库与展厅的绘制调用。若静态物品材质异常可关闭。",
+
+  "tangyuan.options.armor_stand_cache.name": "盔甲架快照缓存",
+  "tangyuan.options.armor_stand_cache.tooltip": "缓存静止盔甲架及其装备的渲染快照并跳过重复姿态遍历，仅在姿态或装备变化时自动失效重建。需先开启实体模型管线。若盔甲架装备更新延迟可关闭。",
+
+  "tangyuan.options.banner_cache.name": "旗帜快照缓存",
+  "tangyuan.options.banner_cache.tooltip": "为每面旗帜缓存图案层渲染快照并保留实时风动摆幅与逐刻光照缓存，减少旗帜密集区的 CPU 开销。需先开启实体模型管线。若旗帜图案异常可关闭。",
+
+  "tangyuan.options.particle_gpu.name": "GPU 粒子管线",
+  "tangyuan.options.particle_gpu.tooltip": "使用 OpenGL 4.3 硬件实例化在 GPU 端展开广告牌粒子，降低大量烟雾、雨滴与特效粒子时的 CPU 负担。若老旧驱动或粒子显示异常可关闭。",
+  "tangyuan.options.particle_gpu.yielded_tooltip": "检测到已安装 AsyncParticles，汤圆已自动让出粒子渲染管线以避免冲突，其余实体、方块实体、HUD 与光影管线均照常运行。",
+
+  "tangyuan.options.hud_batch.name": "HUD 批处理",
+  "tangyuan.options.hud_batch.tooltip": "合并界面贴图、纯色填充、渐变与文字绘制调用，减少 UI 层渲染状态切换开销。若 HUD 层级错乱或第三方界面显示异常可关闭。",
+
+  "tangyuan.options.hiz_occlusion.name": "Hi-Z 遮挡剔除",
+  "tangyuan.options.hiz_occlusion.tooltip": "利用当前帧深度金字塔与计算着色器剔除被地形或建筑完全遮挡的实例，降低 GPU 渲染负载。若发现物体被错误剔除或闪烁可关闭。",
+
+  "tangyuan.options.hiz_async_entity_cull.name": "异步实体遮挡剔除",
+  "tangyuan.options.hiz_async_entity_cull.tooltip": "通过单次异步计算着色器批量检测实体与方块实体的可见性，减少遮挡场景中的不可见实体提交。需先开启 Hi-Z 遮挡剔除。若转头时实体偶发延迟出现可关闭。",
+
+  "tangyuan.options.frustum_cull.name": "工作线程视锥剔除",
+  "tangyuan.options.frustum_cull.tooltip": "在工作线程预剔除包围球位于镜头视锥之外的部件，避免无意义的顶点变换与提交。若大尺寸模型边缘突然消失可关闭。",
+
+  "tangyuan.options.shader_instancing.name": "光影 GPU 实例化",
+  "tangyuan.options.shader_instancing.tooltip": "在 Oculus/Iris 光影模式下为 G-Buffer 主通道启用 GPU 常驻实例化后端，大幅提升开光影时的实体与载具帧率。若特定光影包材质异常可关闭。",
+
+  "tangyuan.options.shader_shadow_instancing.name": "光影阴影实例化",
+  "tangyuan.options.shader_shadow_instancing.tooltip": "在光影阴影通道启用 GPU 实例化与盔甲架快照重放，降低动态阴影绘制开销。需先开启光影 GPU 实例化。若阴影缺失或闪烁可关闭。",
+
+  "tangyuan.options.shader_fast_bind.name": "光影快速绑定",
+  "tangyuan.options.shader_fast_bind.tooltip": "在同一次刷新中连续复用相同扩展着色器及其常驻纹理/帧缓冲绑定，减少状态切换开销。需先开启光影 GPU 实例化。若出现贴图串用或法线异常可关闭。",
+
+  "tangyuan.options.shader_particle_gpu.name": "光影 GPU 粒子",
+  "tangyuan.options.shader_particle_gpu.tooltip": "在 Oculus/Iris 光影包下继续使用硬件实例化渲染纹理粒子，提升特效密集场景帧率。需先开启 GPU 粒子管线。若光影中粒子发光或颜色异常可关闭。",
+
+  "tangyuan.options.shader_hiz_occlusion.name": "光影 Hi-Z 遮挡剔除",
+  "tangyuan.options.shader_hiz_occlusion.tooltip": "使用光影 G-Buffer 不透明深度在主通道执行 GPU 遮挡剔除，阴影通道永不剔除以免影体缺失。需先开启 Hi-Z 遮挡剔除。若室内外切换时物体异常隐没可关闭。",
+
+  "tangyuan.options.shadow_cull.name": "阴影智能剔除",
+  "tangyuan.options.shadow_cull.tooltip": "在光影阴影通道跳过水下小型生物与过远实体/方块实体的不可见阴影绘制，显著减轻阴影贴图负载。若需要极远距或水下微小生物投影可关闭。",
+
+  "tangyuan.options.shadow_entity_max_dist.name": "阴影实体最大距离",
+  "tangyuan.options.shadow_entity_max_dist.tooltip": "设置光影阴影通道中常规实体与方块实体的投影距离（大型实体自动翻倍，小型实体减半且上限 24 格）。调低可明显提升帧率，调高可增加远处阴影细节。"
+}

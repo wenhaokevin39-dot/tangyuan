@@ -1,0 +1,102 @@
+Tangyuan Core Engine — All Rights Reserved (with Custom Exceptions)
+Copyright (c) 2026 Wenhao_Kevin39. All Rights Reserved.
+
+================================================================================
+API Carve-Out / 公共 API 独立授权声明
+================================================================================
+The public API package `src/tangyuan/api/` (`tangyuan.api.*`) is SEPARATELY
+licensed under the MIT License. See `LICENSE-API-MIT` (packaged in the release
+jar as `META-INF/LICENSE-API-MIT`).
+
+公共 API 包 `src/tangyuan/api/`（`tangyuan.api.*`）独立采用 MIT 协议授权，
+完整条款见 `LICENSE-API-MIT`（随发布 jar 打包为 `META-INF/LICENSE-API-MIT`）。
+
+All other portions of Tangyuan (including its core rendering engine, GPU
+pipelines, shaders, mixins, caches, GUI integration, and binary builds) are
+governed by the terms below.
+
+除 `tangyuan.api.*` 外的汤圆（Tangyuan）全部内容（包括但不限于核心渲染引擎、
+GPU 管线、着色器、Mixin、缓存系统、界面集成与编译产物）均受以下条款约束。
+
+================================================================================
+1. Personal Study & Self-Use Modification / 个人学习与自用修改
+================================================================================
+Individuals may inspect, clone, compile, and modify the source code strictly for
+non-commercial personal study, debugging, and local self-use. Modified source
+code or modified compiled builds MUST NOT be publicly released, redistributed,
+shared, or uploaded as derivative mods to any platform or community.
+
+个人可在非商业前提下查阅、克隆、编译和修改源码，仅限个人学习、调试与本地自用。
+任何修改后的源码或编译产物**禁止**对外公开发布、二次分发、传播或作为衍生模组
+上传至任何平台或社区。
+
+================================================================================
+2. Strict Anti-Competitor Clause / 严格反竞品条款
+================================================================================
+No person or entity — including free, non-profit, or open-source projects — may
+reference, copy, decompile, reverse-engineer, port, or otherwise use this
+project's core source code, shaders, algorithms, data layouts, or architectural
+implementation to develop, maintain, improve, or distribute any competing
+Minecraft optimization or rendering mod.
+
+任何个人或组织（包括免费、非营利或开源项目）均**不得**参考、复制、反编译、
+逆向工程、移植或以其他方式使用本项目的核心源码、着色器、算法、数据布局或
+架构实现，用于开发、维护、改进或分发任何具有竞争关系的 Minecraft 优化或渲染模组。
+
+================================================================================
+3. Normal Player Ecosystem Whitelist / 正常玩家生态白名单
+================================================================================
+Permission is granted, free of charge, for the following legitimate community
+uses using the official, unmodified release binary:
+
+在仅使用官方未修改发布版二进制（`.jar`）的前提下，免费许可以下正常社区用途：
+
+(a) Modpacks / 公开整合包:
+    Modpack authors may include the official unmodified binary in public
+    modpacks, including distribution through official CurseForge / Modrinth
+    mechanisms with standard platform creator revenue.
+    整合包作者可在公开整合包中收录官方未修改版 `.jar`（含通过 CurseForge /
+    Modrinth 官方机制分发并获得平台常规创作者分成）。
+
+(b) Videos & Livestreams / 视频与直播:
+    Content creators may record, stream, showcase, and review gameplay using
+    this mod, including standard platform monetization.
+    内容创作者可使用本模组录制视频、直播、展示与评测，并享受平台常规变现。
+
+(c) Non-Profit & Donation Servers / 公益服与捐赠服:
+    Non-profit and community donation-supported multiplayer servers may
+    recommend or require players to install the official unmodified client mod.
+    非营利公益服及接受社区自愿捐赠的多人服务器可推荐或要求玩家安装官方未修改版
+    客户端模组。
+
+================================================================================
+4. Absolute Prohibitions & Attribution / 绝对禁止事项与署名要求
+================================================================================
+Strictly prohibited:
+- Selling or reselling this mod in any form;
+- Bundling this mod into paid modpacks, paid clients, paid launchers, or
+  paywalled downloads;
+- Unauthorized redistribution, mirroring, or reuploading to third-party file
+  hosts, mod repost sites, or download aggregators.
+
+绝对禁止：
+- 以任何形式出售或倒卖本模组；
+- 将本模组打包进收费整合包、付费客户端、付费启动器或任何付费下载内容；
+- 未经授权将本模组搬运、镜像或二次上传至第三方网盘、转载站或下载聚合站。
+
+Attribution / 署名要求:
+All permitted uses must retain original author attribution
+(`Wenhao_Kevin39`) and include a link to the official release page once
+published.
+
+所有获许可的使用均须保留原作者署名（`Wenhao_Kevin39`），并在官方发布页上线后
+附上指向官方发布页的链接。
+
+================================================================================
+Disclaimer / 免责声明
+================================================================================
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR (`Wenhao_Kevin39`) BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.

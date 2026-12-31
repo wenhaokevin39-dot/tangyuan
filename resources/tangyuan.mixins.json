@@ -1,0 +1,40 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "tangyuan.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "tangyuan.mixin.TangyuanMixinPlugin",
+  "client": [
+    "BlockEntityDispatchMixin",
+    "EntityDispatchMixin",
+    "ArmorStandCacheMixin",
+    "MooncakeWindowMixin",
+    "ModelPartAccessor",
+    "SpriteCoordinateExpanderAccessor",
+    "RenderTypeAccessor",
+    "RenderStateShardAccessor",
+    "ShaderInstanceAccessor",
+    "ModelPartRenderMixin",
+    "BufferSourceMixin",
+    "OculusBufferSourceMixin",
+    "OculusShadowRendererMixin",
+    "LevelRenderWorldMixin",
+    "SimpleBakedModelMixin",
+    "ItemRendererMixin",
+    "ModelBlockRendererMixin",
+    "ForgeGuiMixin",
+    "GuiGraphicsMixin",
+    "BufferUploaderMixin",
+    "GlStateManagerHudMixin",
+    "GlStateManagerBooleanStateMixin",
+    "GuiHotbarMixin",
+    "ParticleAccessor",
+    "ParticleLightCacheMixin",
+    "SingleQuadParticleAccessor",
+    "TextureSheetParticleAccessor",
+    "ParticleEngineMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

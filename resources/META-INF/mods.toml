@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/wenhaokevin39-dot/tangyuan/issues"
+
+[[mods]]
+modId="tangyuan"
+version="0.28.2"
+displayName="汤圆"
+displayURL="https://github.com/wenhaokevin39-dot/tangyuan"
+authors="Wenhao_Kevin39"
+credits="Embeddium, Oculus/Iris, Minecraft Forge & Mojang"
+logoFile="icon.png"
+logoBlur=false
+displayTest="IGNORE_ALL_VERSION"
+description='''客户端通用数据驱动 GPU 渲染引擎（需 OpenGL 4.3+，低于 4.3 自动进入原版安全回退模式）。内置原版 ModelPart/BakedModel/粒子/HUD 管线与 Hi-Z 遮挡剔除，兼容 Oculus/Iris 光影包与 Embeddium 视频设置界面；公共 SPI（tangyuan.api.*）独立采用 MIT 协议授权。
+
+Client-side data-driven GPU rendering engine (OpenGL 4.3+ required; automatic safe vanilla fallback on older drivers). Includes vanilla ModelPart/BakedModel/particle/HUD pipelines, Hi-Z occlusion culling, Oculus/Iris shaderpack support, Embeddium Video Settings integration, and an MIT-licensed public API (tangyuan.api.*).'''
+
+[[dependencies.tangyuan]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="CLIENT"
+
+[modproperties.tangyuan]
+catalogueImageIcon="icon.png"

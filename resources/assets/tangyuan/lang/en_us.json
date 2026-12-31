@@ -1,0 +1,71 @@
+{
+  "tangyuan.options.page.pipeline": "Pipeline",
+  "tangyuan.options.page.shaders": "Shaders",
+  "tangyuan.options.unit.blocks": "%s blocks",
+
+  "tangyuan.options.backend.auto": "Auto",
+  "tangyuan.options.backend.cpu_batch": "CPU Batch",
+  "tangyuan.options.backend.gpu_resident": "GPU Resident",
+
+  "tangyuan.options.vanilla_mode.off": "Off",
+  "tangyuan.options.vanilla_mode.pilot": "Pilot",
+  "tangyuan.options.vanilla_mode.vanilla": "Vanilla",
+  "tangyuan.options.vanilla_mode.all": "All",
+
+  "tangyuan.options.enabled.name": "Tangyuan Master Switch",
+  "tangyuan.options.enabled.tooltip": "Enables Tangyuan's GPU rendering pipelines. Turning this off falls back to vanilla rendering for all sub-modules, useful for quickly isolating visual or compatibility issues.",
+  "tangyuan.options.enabled.unsupported_tooltip": "Current GPU driver only supports OpenGL %s (OpenGL 4.3+ required). All Tangyuan GPU pipelines are automatically in safe vanilla fallback mode.",
+  "tangyuan.fallback.chat_notice": "§e[Tangyuan] Detected OpenGL %s (OpenGL 4.3+ required). Tangyuan has automatically switched to safe vanilla fallback mode.",
+
+  "tangyuan.options.backend.name": "Render Backend",
+  "tangyuan.options.backend.tooltip": "Selects the geometry submission backend. Auto uses GPU-resident drawing when supported; CPU Batch keeps the legacy path. Switch to CPU Batch if VRAM or visual issues occur.",
+
+  "tangyuan.options.vanilla_mode.name": "Entity Model Pipeline",
+  "tangyuan.options.vanilla_mode.tooltip": "Controls GPU instancing scope for vanilla ModelPart entities and block entities. Pilot accelerates ArmorStands and Banners only; Vanilla covers minecraft: entities; All also includes safe mod entities. Lower this if a modded entity renders incorrectly.",
+
+  "tangyuan.options.baked_model.name": "Static Model Batching",
+  "tangyuan.options.baked_model.tooltip": "Enables GPU instancing for dropped items, item frames, held items, and static baked block models to cut draw calls in dense storage areas. Disable if static item textures appear wrong.",
+
+  "tangyuan.options.armor_stand_cache.name": "ArmorStand Snapshot Cache",
+  "tangyuan.options.armor_stand_cache.tooltip": "Caches render snapshots for static ArmorStands and skips redundant pose traversal, automatically invalidating on pose or equipment changes. Requires Entity Model Pipeline. Disable if equipment updates appear stale.",
+
+  "tangyuan.options.banner_cache.name": "Banner Snapshot Cache",
+  "tangyuan.options.banner_cache.tooltip": "Caches per-banner pattern snapshots while preserving live wind sway and per-tick lighting to cut CPU overhead in banner-heavy areas. Requires Entity Model Pipeline. Disable if banner patterns look incorrect.",
+
+  "tangyuan.options.particle_gpu.name": "GPU Particle Pipeline",
+  "tangyuan.options.particle_gpu.tooltip": "Expands billboard particles on the GPU using OpenGL 4.3 hardware instancing to reduce CPU load during heavy smoke, rain, and effects. Disable on problematic drivers or if particles render abnormally.",
+  "tangyuan.options.particle_gpu.yielded_tooltip": "AsyncParticles detected. Tangyuan has automatically yielded particle rendering to avoid conflicts; all other Tangyuan pipelines remain active.",
+
+  "tangyuan.options.hud_batch.name": "HUD Batching",
+  "tangyuan.options.hud_batch.tooltip": "Coalesces 2D HUD blits, fills, gradients, and text flushes to cut UI render state changes. Disable if HUD layering or third-party overlays appear out of order.",
+
+  "tangyuan.options.hiz_occlusion.name": "Hi-Z Occlusion Culling",
+  "tangyuan.options.hiz_occlusion.tooltip": "Uses a current-frame depth pyramid and compute shader to cull instances fully hidden behind terrain or walls. Disable if visible objects are wrongly culled or flicker.",
+
+  "tangyuan.options.hiz_async_entity_cull.name": "Async Entity Occlusion",
+  "tangyuan.options.hiz_async_entity_cull.tooltip": "Batch-tests entity and block entity visibility with a single async compute dispatch to skip occluded submissions. Requires Hi-Z Occlusion Culling. Disable if entities pop in when turning quickly.",
+
+  "tangyuan.options.frustum_cull.name": "Worker Frustum Culling",
+  "tangyuan.options.frustum_cull.tooltip": "Culls parts whose bounding spheres fall outside the camera frustum on worker threads to avoid wasted vertex transforms. Disable if edges of oversized models disappear prematurely.",
+
+  "tangyuan.options.shader_instancing.name": "Shader GPU Instancing",
+  "tangyuan.options.shader_instancing.tooltip": "Enables the GPU-resident instancing backend for the Main G-Buffer pass under Oculus/Iris shaderpacks, greatly boosting entity and vehicle FPS. Disable if a specific shaderpack renders incorrectly.",
+
+  "tangyuan.options.shader_shadow_instancing.name": "Shader Shadow Instancing",
+  "tangyuan.options.shader_shadow_instancing.tooltip": "Enables GPU instancing and ArmorStand snapshot replay during the shader Shadow Pass to reduce dynamic shadow cost. Requires Shader GPU Instancing. Disable if shadows are missing or flicker.",
+
+  "tangyuan.options.shader_fast_bind.name": "Shader Fast-Bind",
+  "tangyuan.options.shader_fast_bind.tooltip": "Keeps ExtendedShader, sampler, and framebuffer bindings resident across consecutive materials within a flush. Requires Shader GPU Instancing. Disable if textures or normal maps appear swapped.",
+
+  "tangyuan.options.shader_particle_gpu.name": "Shader GPU Particles",
+  "tangyuan.options.shader_particle_gpu.tooltip": "Keeps hardware-instanced GPU billboard particles active under Oculus/Iris shaderpacks for faster particle-heavy scenes. Requires GPU Particle Pipeline. Disable if shaded particles look tinted or overly bright.",
+
+  "tangyuan.options.shader_hiz_occlusion.name": "Shader Hi-Z Occlusion",
+  "tangyuan.options.shader_hiz_occlusion.tooltip": "Runs GPU Hi-Z occlusion culling in the Main Pass using G-Buffer opaque depth under shaders; the Shadow Pass is never culled. Requires Hi-Z Occlusion Culling. Disable if objects disappear near portals or doorways.",
+
+  "tangyuan.options.shadow_cull.name": "Smart Shadow Culling",
+  "tangyuan.options.shadow_cull.tooltip": "Skips negligible shadow-map draws for tiny underwater entities and distant entities or block entities under shaderpacks. Disable if you need distant or tiny underwater shadows.",
+
+  "tangyuan.options.shadow_entity_max_dist.name": "Shadow Entity Max Distance",
+  "tangyuan.options.shadow_entity_max_dist.tooltip": "Maximum Shadow Pass distance in blocks for standard entities and block entities (large entities get 2x; tiny entities get 0.5x capped at 24). Lower for more FPS; raise for sharper distant shadows."
+}
